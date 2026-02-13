@@ -1,0 +1,19 @@
+{
+  "name": "Pomodoro PWA",
+  "short_name": "Pomodoro",
+  "description": "25分作業+5分休憩を繰り返すシンプルなポモドーロタイマー",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
